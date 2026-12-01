@@ -54,7 +54,7 @@ const NavBar = () => {
 
   return (
     <>
-      <div className="lg:mb-20 mb-10 flex items-center lg:justify-between justify-center py-6">
+      <div className="flex items-center lg:justify-between justify-center py-6">
         <div className="flex flex-shrink-0 items-center lg:w-48 w-32">
           <img src={logo} alt="logo" />
         </div>
@@ -62,7 +62,7 @@ const NavBar = () => {
           <ul className="list flex items-center justify-center gap-5">
             {links.map((link) => (
               <a key={link.href} href={link.href}>
-                <li className="font-bold lg:text-xl text-sm hover:text-pink-300">
+                <li className="font-bold text-center lg:text-xl text-sm hover:text-pink-300">
                   {link.label}
                 </li>
               </a>
